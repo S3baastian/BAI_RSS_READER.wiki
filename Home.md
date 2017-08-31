@@ -8,17 +8,24 @@ https://build.phonegap.com
 
 
 ## Opis działania programu:
-Po uruchomieniu aplikacji użytkownik proszony jest o założenie konta. Następnie przekierowywany jest do panelu wyboru portali informacyjnych, z których chce pobierać wiadomości. 
+Po uruchomieniu aplikacji użytkownik proszony jest o założenie konta.
+![](http://sklep213251.shoparena.pl/upload/projekt/1.png)
+
+ Następnie przekierowywany jest do panelu wyboru portali informacyjnych, z których chce pobierać wiadomości. 
 Wiadomości podzielone na kategorię:
 - z kraju
 - ze świata
 - sport
 - biznes
 - rozrywka
-
+<center>
+![](http://sklep213251.shoparena.pl/upload/projekt/4.png)
+</center>
 Do każdej kategorii możliwe jest przypisanie portali informacyjnych. Dla kategorii z kraju można wybrać np. wp.pl oraz onet.pl. 
 
 Dostępna jest również zakładka z ustawieniami, co pozwala na edycję preferencji dotyczących portali w dowolnym momencie użytkowania.
+
+![](http://sklep213251.shoparena.pl/upload/projekt/5.png)
 
 ## UŻYTE PLUGINY PHONEGAPA:
 Do stworzenia aplikacji użyto następujących wtyczek:
