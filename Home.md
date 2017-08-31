@@ -1,12 +1,6 @@
 # RSS Reader
 Aplikacja pozwalająca na czytanie wiadomości z kilku źródłem w jednym miejscu. 
 
-## Uruchomienie aplikacji:
-
-Aby uruchomić aplikację należy skompilować program przy użyciu rozwiązania dostarczonego przez Adobe:
-https://build.phonegap.com
-
-
 ## Opis działania programu:
 Po uruchomieniu aplikacji użytkownik proszony jest o założenie konta.
 ![Login](http://sklep213251.shoparena.pl/upload/projekt/1.png)
