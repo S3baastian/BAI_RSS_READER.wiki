@@ -9,7 +9,7 @@ https://build.phonegap.com
 
 ## Opis działania programu:
 Po uruchomieniu aplikacji użytkownik proszony jest o założenie konta.
-![](http://sklep213251.shoparena.pl/upload/projekt/1.png)
+![Login](http://sklep213251.shoparena.pl/upload/projekt/1.png)
 
  Następnie przekierowywany jest do panelu wyboru portali informacyjnych, z których chce pobierać wiadomości. 
 Wiadomości podzielone na kategorię:
